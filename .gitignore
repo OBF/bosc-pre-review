@@ -1,0 +1,7 @@
+# Abstract PDF archives (too large for git; see data/README.md)
+data/abstracts/
+data/*.tar.gz
+data/*.tsv.gz
+
+# Output files from bosc-open-check runs
+bosc_open_check_*.tsv

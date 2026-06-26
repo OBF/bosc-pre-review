@@ -9,7 +9,7 @@ disable-model-invocation: true
 Run `claude` from the root of the bosc-pre-review repo, then type
   /bosc-pre-review
   Then paste in the abstract metadata table (which should have tab-delimited columns: #, Title, License, Source)
-  Optionally include an Abstract column (5th column) for better Fresh checking.
+  Optionally include an Abstract column (5th column) for better Fresh checking; the full abstract PDF can also be provided to the pre-reviewer (preferred when available).
   # is an identifier assigned to the abstract (doesn't have to be numeric)
   Title is the abstract title
   License is the license the author provided in their submission
@@ -27,7 +27,7 @@ The user will supply a table with these columns:
 #    Title    License    Source    [Abstract]
 ```
 
-The `Abstract` column is optional but strongly recommended for better R3 (Fresh) checking. If abstract text is provided, it will be compared against the full text of prior BOSC submissions.
+The `Abstract` column is optional but strongly recommended for better R3 (Fresh) checking. The submission's abstract for the Fresh check can be supplied either as this `Abstract` column (the short EasyChair abstract) or as the full uploaded abstract PDF — the BOSC organizers made the full PDFs available to the pre-reviewer, and the full text is preferred when present. This submission-side text is what gets compared **against** the prior-year reference corpus (`data/bosc-abstracts-full-text.tsv`); it is not the reference itself.
 
 If no metadata has been provided yet, ask the user to paste it now.
 
@@ -112,7 +112,7 @@ Form labels: **no - basically a repeat** / **not sure** / **previously presented
 
 3. **Full-text comparison (when a candidate match is found):** If either step 1 or step 2 finds a plausible match, compare the abstract texts:
    - For the **old** submission: read the full text from `data/bosc-abstracts-full-text.tsv` (column: FullText). If the FullText column is empty for that row, try reading the PDF from the appropriate year directory under `data/abstracts/`.
-   - For the **new** submission: use the Abstract column from the input table (if provided). If not provided, rely on the title and source URL for comparison.
+   - For the **new** submission: use its abstract text — either the Abstract column from the input table or the full uploaded abstract PDF if it has been made available (the full PDF is preferred when present). If neither is available, rely on the title and source URL for comparison.
    - Assess whether the two abstracts describe the same project, a related project, or unrelated work.
 
 4. **Same team, different tool:** If the same team/org submitted a prior abstract about a different tool or project (e.g., team previously presented "Codefair" but now submits "Posters.science"), score 3 — these are genuinely different projects even though the authors overlap.

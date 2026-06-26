@@ -1,6 +1,6 @@
 # data/
 
-This directory contains reference data used by the `bosc-open-check` skill.
+This directory contains reference data used by the `bosc-pre-review` skill.
 
 ## bosc-abstracts-accepted.tsv
 

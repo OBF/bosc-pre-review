@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 prep_submissions.py — normalize an EasyChair submissions TSV into the
-4-column input table that /bosc-open-check expects.
+4-column input table that /bosc-pre-review expects.
 
 Usage:
     python3 prep_submissions.py <input.tsv> [--full] [--section SECTION]

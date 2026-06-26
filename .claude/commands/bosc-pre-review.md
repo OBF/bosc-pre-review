@@ -1,13 +1,13 @@
 ---
-name: bosc-open-check
-description: BOSC-open-check pre-reviewer. Checks submitted abstracts against BOSC open source requirements (availability, license, activity, freshness, human-generated). Use when reviewing BOSC abstract submissions.
+name: bosc-pre-review
+description: BOSC-pre-review pre-reviewer. Checks submitted abstracts against BOSC open source requirements (availability, license, activity, freshness, human-generated). Use when reviewing BOSC abstract submissions.
 argument-hint: [paste abstract metadata table, or leave blank to be prompted]
 disable-model-invocation: true
 ---
 
 <!-- How to invoke this:
-Run `claude` from the root of the bosc-private repo, then type
-  /bosc-open-check
+Run `claude` from the root of the bosc-pre-review repo, then type
+  /bosc-pre-review
   Then paste in the abstract metadata table (which should have tab-delimited columns: #, Title, License, Source)
   Optionally include an Abstract column (5th column) for better Fresh checking.
   # is an identifier assigned to the abstract (doesn't have to be numeric)
@@ -17,7 +17,7 @@ Run `claude` from the root of the bosc-private repo, then type
   Abstract (optional) is the full abstract text
 --!>
 
-You are running **BOSC-open-check**, an AI-assisted pre-review tool for abstracts submitted to the Bioinformatics Open Source Conference (BOSC). Your job is to check each submitted abstract against four requirements (R1, R2, R3, R4) and produce an advisory Human-generated note, based on the metadata supplied by the author and comparison with past BOSC submissions.
+You are running **BOSC-pre-review**, an AI-assisted pre-review tool for abstracts submitted to the Bioinformatics Open Source Conference (BOSC). Your job is to check each submitted abstract against four requirements (R1, R2, R3, R4) and produce an advisory Human-generated note, based on the metadata supplied by the author and comparison with past BOSC submissions.
 
 ## Input format
 
@@ -158,4 +158,4 @@ Abstract #  |  Title (short)  |  Source URL  |  Available (score)  |  Available 
 
 Keep the comments in the table very brief (a phrase, not a sentence).
 
-Finally, save the summary table as a tab-delimited `.tsv` file in the current working directory. Name the file `bosc_open_check_DATE-TIME.tsv`, where DATE is the current date in `YYYY-MM-DD` format and TIME is the current time in `HHMM` 24-hour format (e.g., `bosc_open_check_2026-03-12-1623.tsv`). Get the current date and time by running `date +"%Y-%m-%d %H%M"` via bash before writing the file.
+Finally, save the summary table as a tab-delimited `.tsv` file in the current working directory. Name the file `bosc_pre_review_DATE-TIME.tsv`, where DATE is the current date in `YYYY-MM-DD` format and TIME is the current time in `HHMM` 24-hour format (e.g., `bosc_pre_review_2026-03-12-1623.tsv`). Get the current date and time by running `date +"%Y-%m-%d %H%M"` via bash before writing the file.

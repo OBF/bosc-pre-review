@@ -1,8 +1,8 @@
-# bosc-private
+# bosc-pre-review
 
 For BOSC planning and review. Private to BOSC org committee (and a few privileged reviewers).
 
-## bosc-open-check
+## bosc-pre-review
 
 An AI-assisted pre-review tool for BOSC abstract submissions. It checks each abstract against four open source requirements:
 
@@ -21,8 +21,8 @@ An AI-assisted pre-review tool for BOSC abstract submissions. It checks each abs
 
 1. Clone this repo and `cd` into it:
    ```
-   git clone git@github.com:OBF/bosc-private.git
-   cd bosc-private
+   git clone git@github.com:OBF/bosc-pre-review.git
+   cd bosc-pre-review
    ```
 
 2. (Optional, for full R3 checking) Download the abstract PDF archive from the BOSC pre-review Google Drive folder and extract it:
@@ -38,7 +38,7 @@ From the root of this repo, start Claude Code and invoke the skill:
 
 ```
 claude
-/bosc-open-check
+/bosc-pre-review
 ```
 
 Then paste in the abstract metadata. The expected format is a table with columns:

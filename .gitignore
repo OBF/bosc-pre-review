@@ -11,5 +11,5 @@ easychair_*.tsv
 ISMB_*.xlsx
 clean_*.tsv
 
-# Output files from bosc-open-check runs
-bosc_open_check_*.tsv
+# Output files from bosc-pre-review runs
+bosc_pre_review_*.tsv

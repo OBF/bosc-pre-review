@@ -1,6 +1,6 @@
 ---
 name: bosc-pre-review
-description: BOSC-pre-review pre-reviewer. Checks submitted abstracts against BOSC open source requirements (availability, license, activity, freshness, human-generated). Use when reviewing BOSC abstract submissions.
+description: BOSC AI-assisted pre-reviewer. Checks submitted abstracts against BOSC requirements (availability, license, activity, freshness, human-generated). The BOSC organizers ran this against submitted abstracts and provided the results to the human reviewers for their information; the reviewers were free to use the information as they saw fit. These AI-generated assessments were not used directly to score abstracts or make decisions.
 argument-hint: [paste abstract metadata table, or leave blank to be prompted]
 disable-model-invocation: true
 ---

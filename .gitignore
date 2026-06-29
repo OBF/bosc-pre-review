@@ -3,5 +3,13 @@ data/abstracts/
 data/*.tar.gz
 data/*.tsv.gz
 
-# Output files from bosc-open-check runs
-bosc_open_check_*.tsv
+# Generated full-text corpus (contains confidential abstract text; regenerate locally with extract_abstracts.py)
+data/bosc-abstracts-full-text.tsv
+
+# EasyChair exports (contain PII — never commit)
+easychair_*.tsv
+ISMB_*.xlsx
+clean_*.tsv
+
+# Output files from bosc-pre-review runs
+bosc_pre_review_*.tsv

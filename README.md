@@ -1,6 +1,6 @@
 # bosc-pre-review
 
-For BOSC planning and review. Private to BOSC org committee (and a few privileged reviewers).
+For use by BOSC org committee.
 
 ## bosc-pre-review
 
